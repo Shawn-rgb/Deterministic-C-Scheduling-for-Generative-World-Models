@@ -1,0 +1,1 @@
+g++ scheduler.cpp -o scheduler -lzmq
